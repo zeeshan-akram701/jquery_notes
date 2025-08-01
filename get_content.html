@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $(".button").click(function(){
+                alert("text:"  +  $("p").text());
+
+            })
+
+        $(".button2").click(function(){
+            alert("html:" + $("p").html());
+        })
+
+        $(".button3").click(function(){
+            alert("attribute:" + $("a").attr("href"));
+        })
+
+        $(".button4").click(function(){
+        alert("value:"+  $(".field").val());
+          })
+          $("p").css("background-color","yellow");
+        });
+    </script>
+</head>
+<body>
+    <p> <a href="https://www.google.com" class="link"></a>this is <i>italic</i> paragraph</p>
+    <button class="button">click me to see only text</button>
+    <button class="button2">click me to see html</button>
+    <button class="button3">click me to see Attr</button>
+    <button class="button4">click me to see value</button>
+
+
+    <input type="text" class="field" value="zeeshan akram">
+
+</body>
+</html>

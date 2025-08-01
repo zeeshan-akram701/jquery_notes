@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show/Hide Example</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .box {
+            background-color: #fff;
+            border: 2px solid #3498db;
+            padding: 20px;
+            width: 300px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .box button {
+            padding: 10px 20px;
+            margin: 10px 5px;
+            border: none;
+            border-radius: 5px;
+            background-color: #3498db;
+            color: white;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .box button:hover {
+            background-color: #2980b9;
+        }
+
+        .para {
+            display: none;
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #e8f4fd;
+            border: 1px solid #b3d7f0;
+            border-radius: 5px;
+        }
+    </style>
+    <script>
+        $(document).ready(function(){
+            $(".hide").click(function(){
+                $(".para").slideUp(400);
+            });
+            $(".show").click(function(){
+                $(".para").slideDown(400);
+            });
+        });
+    </script>
+</head>
+<body>
+    <div class="box">
+        <button class="hide">Hide</button>
+        <button class="show">Show</button>
+        <p class="para">This is the content inside the box.</p>        
+    </div>
+</body>
+</html>
